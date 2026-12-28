@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/HomePage",
+    "pages/RecommendPage",
+    "pages/ResultPage",
+    "pages/LoginPage",
+    "pages/MinePage",
+    "pages/RecipientProfile",
+    "pages/FlowerWikiPage"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "花语助手主模块"
+    },
+    {
+      "name": "entry_desc",
+      "value": "花语助手入口Ability"
+    },
+    {
+      "name": "entry_label",
+      "value": "花语助手"
+    }
+  ]
+}
